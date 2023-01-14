@@ -7,7 +7,6 @@
 # 운영 story
 
 * [팀 문화](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
-* [기술 스택](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 * [Git 컨벤션](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [멘토링 일지](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 
