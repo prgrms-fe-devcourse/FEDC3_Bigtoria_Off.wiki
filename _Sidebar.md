@@ -1,5 +1,8 @@
 # 빅's story
 
+* [Bigtoria 기능](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/Bigtoria-%EA%B8%B0%EB%8A%A5)
+* [API](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/API-%EB%AC%B8%EC%84%9C)
+
 # 운영 story
 
 * [개발 문화](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)
