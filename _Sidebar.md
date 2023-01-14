@@ -1,3 +1,5 @@
+# 빅토리아 이야기
+
 # 운영 이야기
 
 * [개발 문화](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)
@@ -6,6 +8,6 @@
 
 # 개발새발 이야기
 
-* [1차 개발 이야기](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/1%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0)
+* [1차 개발새발](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/1%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0)
 
 # 기술 이야기
