@@ -4,7 +4,7 @@
 
 * [기술 스택](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
-* [깃](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/Git-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+* [Git](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/Git-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 개발 이야기
 
