@@ -22,7 +22,7 @@
 | `refactor` | 프로덕션 코드 **리팩토링**(변수명 개선 등)
 | `chore` | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 production 코드 변경은 없음) ex. package.json 변경
 
-# GIT 모델
+# 🧩 GIT 모델
 <div align="center">
 <img src="https://user-images.githubusercontent.com/105067764/212469697-23b193b6-3f8b-441d-a49c-2b59eb2ec8b3.png" width="70%" />
 <p><i>모델 모식도</i></p>
