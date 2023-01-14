@@ -6,6 +6,6 @@
 
 * [Git](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/Git-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-# 개발 이야기
+# 개발새발 이야기
 
 # 기술 이야기
