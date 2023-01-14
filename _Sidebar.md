@@ -1,4 +1,4 @@
-# 프로젝트 운영?
+# 프로젝트 운영
 
 * [개발 문화](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)
 
