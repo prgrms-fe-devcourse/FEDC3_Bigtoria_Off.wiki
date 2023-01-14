@@ -2,7 +2,7 @@
 
 * [기획](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/%EA%B8%B0%ED%9A%8D)
 * [Bigtoria 기능](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/Bigtoria-%EA%B8%B0%EB%8A%A5)
-* [API](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/API-%EB%AC%B8%EC%84%9C)
+* [API 문서](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/API-%EB%AC%B8%EC%84%9C)
 
 # 운영 story
 
