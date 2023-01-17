@@ -14,5 +14,6 @@
 # 개발새발 story
 
 * [1차 개발새발](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/1%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0)
+* [2차 개발새발](https://github.com/prgrms-fe-devcourse/FEDC3_Bigtoria_Off/wiki/2%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0)
 
 # 기술 story
